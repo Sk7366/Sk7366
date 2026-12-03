@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Sai Kirti Krishnan"/>
+  <img src="./profile_banner.png" width="100%" alt="Sai Kirti Krishnan"/>
 </p>
 
 <h1 align="center">Hi, I'm Sai Kirti Krishnan 👋</h1>
