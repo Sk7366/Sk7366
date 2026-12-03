@@ -54,17 +54,62 @@
 
 ### 🚀 Featured Projects
 
-**🔹 RetinaGuard | Diabetic Retinopathy Classification**
-
-- Five-class diabetic retinopathy severity classification.
-- Built using **PyTorch and EfficientNet-B4**.
-- Explores transfer learning for medical image classification.
-
-**🔹 FindMySchool | AI-Powered School Discovery**
-
-- LLM-powered school discovery and recommendation platform.
-- Features natural language search, parent-fit scoring and school comparisons.
-- Built using **React, TypeScript and Gemini API**.
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/Sk7366/RetinaGuard">🧠 RetinaGuard</a>
+      </h3>
+      <p align="center">
+        <strong>Diabetic Retinopathy Classification</strong>
+      </p>
+      <p>
+        A deep learning-based system for classifying retinal fundus images
+        into five diabetic retinopathy severity levels.
+      </p>
+      <ul>
+        <li>Uses a pretrained EfficientNet-B4 architecture.</li>
+        <li>Implements transfer learning with PyTorch.</li>
+        <li>Explores deep learning for medical image classification.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Computer_Vision-0078D4?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=flat-square"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/Sk7366/RetinaGuard">View Repository →</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/Sk7366/FindMySchool">🏫 FindMySchool</a>
+      </h3>
+      <p align="center">
+        <strong>LLM-Powered School Discovery Platform</strong>
+      </p>
+      <p>
+        A parent-focused platform that helps discover, filter and compare
+        schools through natural-language search and structured recommendations.
+      </p>
+      <ul>
+        <li>Natural-language school discovery.</li>
+        <li>Deterministic Parent Fit Scoring.</li>
+        <li>School comparison and AI-powered assistance.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/Sk7366/FindMySchool">View Repository →</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -94,7 +139,7 @@
 
 ### 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/sai-kirti-krishnan-cm/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
