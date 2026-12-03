@@ -1,5 +1,102 @@
-# Sk7366_Sk7366
 
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Sai Kirti Krishnan - AI/ML Engineer"/>
+  <img src="./profile-banner.png" width="100%" alt="Sai Kirti Krishnan"/>
+</p>
+
+<h1 align="center">Hi, I'm Sai Kirti Krishnan 👋</h1>
+
+<h3 align="center">
+  AI/ML Engineer | Building Intelligent Systems
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+LLM-powered+Applications;Deep+Learning+%7C+Computer+Vision;Turning+Ideas+into+Intelligent+Systems" alt="Typing SVG"/>
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Undergraduate in **Computer Science (AI & ML)** at SRM Institute of Science and Technology.
+- 🤖 Interested in building practical AI/ML solutions and intelligent systems.
+- 🧠 Exploring **Large Language Models, RAG, Agentic AI and Multimodal Learning**.
+- 🔬 Interested in research involving deep learning, computer vision and model generalization.
+- 💡 Enjoy working on projects that combine research, engineering and real-world applications.
+- 🚀 Always learning, experimenting and building.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Core Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css"/>
+</p>
+
+**AI / ML & Deep Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn"/>
+</p>
+
+**Frameworks, Tools & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,postgres,docker,aws,gcp,git,github,vscode"/>
+</p>
+
+**AI Ecosystem**
+
+`LangChain` `LangGraph` `Hugging Face` `RAG` `LLMs` `Agentic AI`
+
+---
+
+### 🧪 Featured Projects
+
+**🔹 RetinaGuard**
+- Deep learning-based five-class diabetic retinopathy severity classification.
+- Built using PyTorch and EfficientNet-B4.
+- Explores medical image classification using transfer learning.
+
+**🔹 FindMySchool**
+- LLM-powered school discovery and recommendation platform.
+- Features natural language search, parent-fit scoring and school comparisons.
+- Built using React, TypeScript and Gemini API.
+
+**🔹 NeuroSense**
+- Multimodal machine learning project exploring Parkinson's detection.
+- Combines handwriting, gait and voice-based analysis.
+
+---
+
+### 🔬 Research Interests
+
+- Large Language Models (LLMs)
+- Multimodal Learning
+- Computer Vision
+- Time-Series Forecasting
+- Deep Learning & Model Generalization
+- Agentic AI and Retrieval-Augmented Generation
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sai-kirti-krishnan-cm/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sk7366">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Sai_Kirti/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building intelligent systems, one experiment at a time."</i>
 </p>
