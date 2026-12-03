@@ -52,21 +52,19 @@
 
 ---
 
-### 🧪 Featured Projects
+### 🚀 Featured Projects
 
-**🔹 RetinaGuard**
-- Deep learning-based five-class diabetic retinopathy severity classification.
-- Built using PyTorch and EfficientNet-B4.
-- Explores medical image classification using transfer learning.
+**🔹 RetinaGuard | Diabetic Retinopathy Classification**
 
-**🔹 FindMySchool**
+- Five-class diabetic retinopathy severity classification.
+- Built using **PyTorch and EfficientNet-B4**.
+- Explores transfer learning for medical image classification.
+
+**🔹 FindMySchool | AI-Powered School Discovery**
+
 - LLM-powered school discovery and recommendation platform.
 - Features natural language search, parent-fit scoring and school comparisons.
-- Built using React, TypeScript and Gemini API.
-
-**🔹 NeuroSense**
-- Multimodal machine learning project exploring Parkinson's detection.
-- Combines handwriting, gait and voice-based analysis.
+- Built using **React, TypeScript and Gemini API**.
 
 ---
 
@@ -78,6 +76,19 @@
 - Time-Series Forecasting
 - Deep Learning & Model Generalization
 - Agentic AI and Retrieval-Augmented Generation
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sk7366&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sk7366&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sk7366&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
 
 ---
 
